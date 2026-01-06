@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+form {
+  background: #fff;
+  padding: 25px 30px;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+form h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+form input {
+  width: 100%;
+  padding: 12px 40px 12px 12px; 
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+form input:focus {
+  border-color: #667eea;
+}
+
+form .password {
+  position: relative;
+}
+
+
+form i {
+  position: relative;
+  float: right;
+  margin-top: -42px;
+  margin-right: 12px;
+  color: #777;
+  cursor: pointer;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #667eea;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #5a6fdc;
+}
+
+
+.ul {
+  margin-top: 20px;
+  list-style: none;
+}
+
+
+
+
+.liscontainer {
+  width: 100%;
+  max-width: 420px;
+  margin: 20px auto;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+.liscontainer .ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+.liscontainer .ul li {
+  background: #f5f7ff;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+
+.liscontainer .ul li strong {
+  font-weight: 600;
+  color: #4b5cff;
+}
+
+
+.liscontainer .ul li:hover {
+  background: #e9ecff;
+  transform: scale(1.01);
+  transition: 0.2s ease;
+}
+
+
+.liscontainer .ul:empty::after {
+  content: "No data added yet";
+  display: block;
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  padding: 20px;
+}
